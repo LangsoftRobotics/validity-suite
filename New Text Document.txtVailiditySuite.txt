@@ -1,0 +1,102 @@
+<index. html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HSRI · Ascension House · Langsoft Robotics</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #EFF2F5;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #0B3B60;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #0B3B60;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.badge {
+    background: #E6F0FA;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <div class="badge">Human Systems Resilience Institute</div>
+        <h2>Human Systems Resilience Institute</h2>
+        <p>
+        A nonprofit focused on addressing homelessness, reentry, and workforce development through structured training and real employment pathways.
+        </p>
+        <p>
+        501(c)(3) status pending<br>
+        EIN: 41-3840818
+        </p>
+        <a class="button" href="#">Donate</a>
+    </div>
+
+    <div class="card">
+        <div class="badge">Under Review</div>
+        <h2>The Ascension House</h2>
+        <p>
+        This section is currently under review by our Public Relations Officer.
+        Content will be updated upon approval.
+        </p>
+    </div>
+
+    <div class="card">
+        <div class="badge">Langsoft Robotics LLC</div>
+        <h2>Langsoft Robotics LLC</h2>
+        <p>
+        Langsoft Robotics develops offline-first autonomous systems designed to operate without internet dependency.
+        </p>
+        <p>
+        Applications include agriculture, defense, and field robotics in disconnected environments.
+        </p>
+        <p>
+        EIN: 41-3275942
+        </p>
+        <a class="button" href="#">Partner With Us</a>
+    </div>
+
+</div>
+
+</body>
+</html>
